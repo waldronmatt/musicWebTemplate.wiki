@@ -1,3 +1,20 @@
+## Optimize Design for Large Screens (4k)
+
+Current design continues to expand existing content on larger screens producing undesirable effects on 4k monitors. More research needed to improve.
+
+## Re-Design the Shows Section
+
+Looking to rework the shows section into a responsive table in a similar manner via: https://www.bonjovi.com/tour/
+
+Existing design limitations:
+* Undesirable white-space via tablet and desktop viewports (>= 768px & >= 1024px)
+* Text that is too long will produce uneven spacing results
+
+Future Design Benefits:
+* Will utilize white-space in a more desirable manner (a.k.a table design with title, date, time, location, and ticket columns)
+* Will maintain responsiveness for mobile devices (all content will re-arrange columns top to bottom).
+
+
 ## Meet HTML/CSS Compliance
 
 The music template has li items nested in divs which break HTML compliance. These will need to be reworked as new div items as well as remediation of any other HTML/CSS issues.
