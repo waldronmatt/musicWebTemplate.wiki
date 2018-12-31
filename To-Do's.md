@@ -16,5 +16,5 @@ Other issues:
 
 ## Updating the Black & White Skin
 
-The black and white skin master css files is several commits behind the master (behind the merch and the contact form feature addtions. The skin must be updated to reflect the new css changes.
+The black and white skin master css files is several commits behind the master (behind the merch and the contact form feature additions). The skin must be updated to reflect the new css changes.
 
