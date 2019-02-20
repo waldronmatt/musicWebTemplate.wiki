@@ -2,6 +2,15 @@
 
 Current design continues to expand existing content on larger screens producing undesirable effects on 4k monitors. More research needed to improve.
 
+## Form Validation
+
+Re-develop form validation via client side on the mailing list form using parsley.js
+Re-develop form validation via server side on the contact form to client side using parsley.js and modals
+
+Benefits:
+* More UI friendly
+* Improved performance
+
 ## Re-Design the Shows Section
 
 Looking to rework the shows section into a responsive table in a similar manner via: https://www.bonjovi.com/tour/
