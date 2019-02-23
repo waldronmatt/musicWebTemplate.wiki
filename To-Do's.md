@@ -25,6 +25,10 @@ Future Design Benefits:
 
 ## Fix padding inconsistencies on mobile
 
+Awkward padding gaps exist on mobile including:
+* Buttons/submit buttons with section bottom
+* Text fields with section top
+
 ## Meet HTML/CSS Compliance
 
 The music template has li items nested in divs which break HTML compliance. These will need to be reworked as new div items as well as remediation of any other HTML/CSS issues.
