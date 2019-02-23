@@ -23,6 +23,7 @@ Future Design Benefits:
 * Will utilize white-space in a more desirable manner (a.k.a table design with title, date, time, location, and ticket columns)
 * Will maintain responsiveness for mobile devices (all content will re-arrange columns top to bottom).
 
+## Fix padding inconsistencies on mobile
 
 ## Meet HTML/CSS Compliance
 
