@@ -4,7 +4,7 @@ Current design continues to expand existing content on larger screens producing 
 
 ## Update the press section
 
-- Have each quote on one line. Update <b> to <strong>.
+- Have each quote on one line. Update b tags to strong tags.
 
 ## Update picture tiles
 
