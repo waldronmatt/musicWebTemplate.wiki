@@ -4,12 +4,10 @@ Current design continues to expand existing content on larger screens producing 
 
 ## Form Validation
 
-Re-develop form validation via client side on the mailing list form using parsley.js
-Re-develop form validation via server side on the contact form to client side using parsley.js and modals
+Use parsley.js for client side validation for contact us and mailing list. Add a modal for ajax submission instead of html print.
 
 Benefits:
 * More UI friendly
-* Improved performance
 
 ## Re-Design the Shows Section
 
@@ -45,7 +43,9 @@ Other issues:
 * Style attributes in html
 * CSS errors
 
-## Updating the Black & White Skin
+## Updating the Black & White Skin (Will be Depreciated)
 
-The black and white skin master css files is several commits behind the master (behind the merch and the contact form feature additions). The skin must be updated to reflect the new css changes.
+It will be more sustainable to move to SASS for skins. (Future scope)
+
+~~The black and white skin master css files is several commits behind the master (behind the merch and the contact form feature additions). The skin must be updated to reflect the new css changes.~~
 
