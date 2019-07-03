@@ -2,12 +2,21 @@
 
 Current design continues to expand existing content on larger screens producing undesirable effects on 4k monitors. More research needed to improve.
 
+## Update the press section
+
+- Have each quote on one line. Update <b> to <strong>.
+
+## Update picture tiles
+
+- Include a fade hover effect
+- Re-style the centered text
+- Re-style the tile sizing/padding
+- Update the media queries
+- Remove inline css picture link references
+
 ## Form Validation
 
 Use parsley.js for client side validation for contact us and mailing list. Add a modal for ajax submission instead of html print.
-
-Benefits:
-* More UI friendly
 
 ## Re-Design the Shows Section
 
